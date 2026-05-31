@@ -1,4 +1,4 @@
-# 🚀 W2E Solutions
+# W2E Solutions
 
 Empresa especializada em desenvolvimento de software, aplicações web, inteligência artificial, integrações de sistemas e soluções tecnológicas para empresas de diversos segmentos.
 
